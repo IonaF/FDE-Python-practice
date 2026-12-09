@@ -8,7 +8,6 @@ This folder covers the following topics:
 
 Basically we have created two folders by running the following command in the terminal
 
-`mkdir envs`
-`mkdir modules`
+`mkdir envs` and `mkdir modules`
 
 The details of the process will be covered in the respective sub-folders.
