@@ -1,0 +1,29 @@
+# Modules in Python
+
+*** Ensure you are within the modules folder when performing the steps
+
+## Types of modules
+
+- Built-in modules which are readily available, just import them in the code and use
+- User defined modules which are created by application developers (for prpose of reusing the code throughout the application)
+- Third-party modules created for speciific purposes viz. frameworks
+
+### 1. Built-in modules
+
+- Create a folder at <<git_project_folder>>\env-modules\modules and name it built-in-modules
+- Create a file called test.ipynb inside that folder
+- import math and list out the various functions available in math module using dir()
+- One way of calling a function from built-in module is first importing the module like `import <<module_name>>` and then making the actual function call like `<<module_name>>.<<function_name>>(<<args>>)` 
+- Alternatively we can write the import as `from <<module_name>> import <<function>>` and then call function like `<<function>>(<<args>>)`
+
+### 2. User defined modules
+
+- Create a folder at <<git_project_folder>>\env-modules\modules and name it user-defined-module
+- As we are trying to understand the importance/ benefit of using modules we first try an example without modules. We create a file called without_module.py in the user-defined-module folder.
+- Four basic math operations are implemented (addition, subtraction, multiplication and division) as well as a main method invoking these functions
+- Next, we create 4 files, one for each mathematical operation and implement the respective functions in them. Also create main.py file in which the main method is implemented. The individual files can be considered as "modules" and need to be imported in the main.py file. This approach is reuable as they can be imported and invoked from any other file. Theres only logic and no harcoded values in the module files.
+
+
+https://adcbcareers.jobs.hr.cloud.sap/job/Abu-Dhabi-Senior-Analyst-Systems-Abu/733724322/?from=email&refid=15495283822&utm_source=J2WEmail&source=2&eid=134522-202607161207-22070967322&locale=en_US
+
+### 3. Third-party modules

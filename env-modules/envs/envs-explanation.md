@@ -51,7 +51,7 @@ See image Day 28 - Image 10
 - To initialize project we run `uv init`, series of files/folders will be created specifically the pyproject.toml file
 - Take the code from the app.py file and paste it in the __init__.py file within the src\uv_en_python_approach folder
 - Also create the .env file with the groq api key
-- To add the dependencies we run `uv add openai python-dotenv`, Alternatively you can also create the requirements.txt file and install the dependencies listed therein
+- To add the dependencies we run `uv add openai python-dotenv`, Alternatively you can also create the requirements.txt file and install the dependencies listed therein by `uv pip install -r requirements.txt`
 - We then go to the main program by running `cd src/uv_env_python_approach` and run the program with the command `python __init__.py`
 *** to sync an existing project with uv, say for example we want to sync virtual-env-python-approach, we navigate to that folder and run `uv sync`
 *** you will also notice that uv lock has been enabled automatically to ensure that the installed packages never get automatically upgraded until you upgrade uv itself
