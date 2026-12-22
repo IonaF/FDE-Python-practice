@@ -2,7 +2,7 @@ import requests #requests is a third-party module that allows you to send HTTP r
 
 city = input("Enter city name: ")
 
-url = f"https://wttr.in/{city}?format=j1"
+url = f"https://wttr.in/{city}?format=j1" # Any city within India
 
 response = requests.get(url)
 

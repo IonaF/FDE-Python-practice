@@ -28,3 +28,6 @@
 https://adcbcareers.jobs.hr.cloud.sap/job/Abu-Dhabi-Senior-Analyst-Systems-Abu/733724322/?from=email&refid=15495283822&utm_source=J2WEmail&source=2&eid=134522-202607161207-22070967322&locale=en_US
 
 ### 3. Third-party modules
+- Create a folder at <<git_project_folder>>\env-modules\modules and name it third-party-module
+- Within it create app.py file containing http call to get the weather information of the city the user has input at the terminal
+- In case the requests module is not installed, run `pip install requests` command at the terminal
