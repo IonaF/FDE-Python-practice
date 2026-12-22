@@ -22,6 +22,7 @@
 - As we are trying to understand the importance/ benefit of using modules we first try an example without modules. We create a file called without_module.py in the user-defined-module folder.
 - Four basic math operations are implemented (addition, subtraction, multiplication and division) as well as a main method invoking these functions
 - Next, we create 4 files, one for each mathematical operation and implement the respective functions in them. Also create main.py file in which the main method is implemented. The individual files can be considered as "modules" and need to be imported in the main.py file. This approach is reuable as they can be imported and invoked from any other file. Theres only logic and no harcoded values in the module files.
+- For practice, code was shared with microservices for shopping app, this had to be split as modules.
 
 
 https://adcbcareers.jobs.hr.cloud.sap/job/Abu-Dhabi-Senior-Analyst-Systems-Abu/733724322/?from=email&refid=15495283822&utm_source=J2WEmail&source=2&eid=134522-202607161207-22070967322&locale=en_US
