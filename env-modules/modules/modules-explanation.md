@@ -31,3 +31,14 @@ https://adcbcareers.jobs.hr.cloud.sap/job/Abu-Dhabi-Senior-Analyst-Systems-Abu/7
 - Create a folder at <<git_project_folder>>\env-modules\modules and name it third-party-module
 - Within it create app.py file containing http call to get the weather information of the city the user has input at the terminal
 - In case the requests module is not installed, run `pip install requests` command at the terminal
+
+## Guard Methods
+
+If the file containing the main() method is imported by another file, this main() mehod will not run if we have a guard in place.
+
+- Create a folder at <<git_project_folder>>\env-modules\modules and name it guard-method
+- Create two files within it called main.py and calculator.py
+- In calculator.py we implement the functionality to add two numbers and a print statement to indicate that the calculator module was loaded
+- We also add a guard method in calculator.py stating that if module name is main (which is not so in this case, name is calculator) then the functionality to add two numbers will be called
+- In the main.py we import the calculator module and write a print statement saying main execution has started
+- The addition function will be invoked only when we run `python calculator.py` 
